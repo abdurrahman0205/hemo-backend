@@ -1,0 +1,11 @@
+{
+  "name": "hemo-backend",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Abdur Rahman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
