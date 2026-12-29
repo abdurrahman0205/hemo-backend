@@ -1,4 +1,5 @@
 import express from 'express'
+import cors from 'cors'
 import { MongoClient } from 'mongodb';
 import 'dotenv/config'
 
@@ -6,6 +7,9 @@ import 'dotenv/config'
 const app = express();
 const client = new MongoClient(process.env.DB_URL);
 const port = 5001 || process.env.PORT;
+
+app.use(cors());
+app.use(express.json());
 
 
 
@@ -28,6 +32,15 @@ const donationRequests = db.collection('donation-request')
 app.get('/', (req, res) => {
   res.json('{message: Server is running}')
 })
+
+app.get('/donation-request', async (req, res) => {
+  const data = await donationRequests.find().toArray();
+
+  res.send(data)
+
+})
+
+
 
 
 app.listen(port, () => {
