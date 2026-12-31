@@ -11,6 +11,6 @@ app.get('/', (req, res) => {
   res.json('{message: Server is running}');
 });
 
-app.use('api/donation-request', donationRequestRoute);
+app.use('/api/donation-request', donationRequestRoute);
 
 export default app;
