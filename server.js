@@ -9,3 +9,6 @@ await connectToMongoDB();
 app.listen(port, () => {
   console.log('Server is running...');
 });
+
+
+export default app
