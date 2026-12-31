@@ -14,5 +14,7 @@ app.get('/', (req, res) => {
 
 app.use('/api/donation-request', donationRequestRoute);
 app.use('/api/users', userRoute);
+app.use('/api/users', userRoute);
+app.use('/api/users', userRoute);
 
 export default app;
